@@ -1,0 +1,24 @@
+# виртуальное окружение
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# кэш Python
+__pycache__/
+*.py[cod]
+
+# pytest / mypy
+.pytest_cache/
+.mypy_cache/
+
+# базы данных (crm.db не коммитим)
+*.db
+*.sqlite3
+
+# логи
+*.log
+
+# прочее
+.DS_Store
